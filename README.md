@@ -5,6 +5,10 @@
 Create a report, a letter or a reusable document, then prepare the copy you actually want to share. Docs combines a page editor with privacy review, deliberate output choices and the Bsecure protection workflow.
 
 
+
+> **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
+
+
 ## See the current Windows interface
 
 Actual application captures: Office 0.4.47 and Encryptor 0.1.1. Document contents are synthetic examples. These are interface previews, separate from the explanatory diagrams below.
@@ -74,7 +78,7 @@ Inspection covers the supported categories; it is not a guarantee that every sen
 
 ## Use and support
 
-Free for personal and internal business use under the project licence. Read LICENSE for redistribution and other conditions. Third-party components retain their own licence terms.
+Free for personal, professional and internal business use. Covered original code may be inspected, modified and redistributed only under the licence: attribution and the free distribution chain must be preserved. Selling it, charging for access or incorporating covered code into a paid product or service is prohibited. See [LICENSE](LICENSE), the [English copy](licenses/LICENSE.en.txt) and the [governing Turkish text](licenses/LICENSE.tr.txt). Third-party components retain their own licence terms.
 
 If this is the kind of software you want to see grow, you can buy me a coffee. Support is voluntary and never a condition of using the software.
 
