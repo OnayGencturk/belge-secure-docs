@@ -1,0 +1,81 @@
+# Belge Secure Docs
+
+**Write it well. Review what travels with it.**
+
+Create a report, a letter or a reusable document, then prepare the copy you actually want to share. Docs combines a page editor with privacy review, deliberate output choices and the Bsecure protection workflow.
+
+
+## See the current Windows interface
+
+Actual application captures: Office 0.4.47 and Encryptor 0.1.1. Document contents are synthetic examples. These are interface previews, separate from the explanatory diagrams below.
+
+![Belge Secure Docs Windows interface](docs/images/docs-windows.jpg)
+
+A project brief open for editing in Docs.
+
+## Bring structure to the work you keep reusing.
+
+Build a consistent document with styles, templates, page layout, tables, pictures and document fields. Organise a long draft in Outline view, moving a heading together with the content beneath it.
+
+Reuse selected styles from a template or insert content from another file. Use content controls, headers, footers and page numbering to turn a one-off document into something you can maintain.
+
+![Belge Secure promotional diagram or header](docs/images/docs-en.png)
+
+## Turn data into a document people can read.
+
+Copy results from Sheets or paste CSV into an ordinary document table, then add the explanation behind the figures. Sort tables, convert between text and tables, and insert basic table calculations as document fields.
+
+For repeated letters, choose recipients, preview the merge and save the finished result separately. The private recipient list is not embedded in an ordinary DOCX file. Session operation recordings can replay repeated edits, with one-step undo of the run; they are not VBA macros.
+
+## Check the copy before it leaves you.
+
+Inspect comments, tracked changes, hidden text and document information. Choose the supported categories you want to clean, and review the result. Output preferences can remove personal author details and relevant review timestamps from saved copies.
+
+Keep the working document and the shared output distinct. Use familiar formats when appropriate, or save supported work as Bsecure when the content needs password-based encryption.
+
+For teams, Business can require an approved starting template, save destination and protected output, connecting the document to your organisation’s way of working.
+
+![Belge Secure promotional diagram or header](docs/images/privacy-en.png)
+
+## Continue the job in another tab.
+
+Export your document to PDF and continue in the PDF tab for final page work, compatible certificate or card signing, an optional signing cover and closing record, or a protected output copy.
+
+Return to the Docs tab when the text needs another pass. A second view of the same document, full-screen working and local read-aloud with a suitable Windows voice can help with longer editing sessions.
+
+## Send the copy you intended.
+
+Choose Docs when writing, reviewing personal information and preparing a protected handoff belong to the same job. The work is local, the shared-copy choices are explicit, and the surrounding Office tools stay close.
+
+## Part of the Belge Secure family
+
+Use Belge Secure Docs on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). The five document editors can work as tabs in one Office window.
+
+## Before you rely on it
+
+Windows preview. Check the release information for the package you use and review important imported documents and exported results.
+
+<details>
+<summary>Scope, protection and compatibility</summary>
+
+### Can I work in DOCX and Bsecure?
+
+Yes. Use familiar supported document formats or a Bsecure copy protected by the correct password. Encrypted work integrates supported normal saves, autosaves and outputs; the current Office document-saving limit is 150 MiB of plaintext content.
+
+### Are all proofing languages and voices included?
+
+Availability depends on installed dictionaries, grammar support and suitable Windows voices. Choosing a language does not install them. Paste-from-data creates a static table, not a live embedded workbook.
+
+### How complete is document cleanup?
+
+Inspection covers the supported categories; it is not a guarantee that every sensitive detail is found. Review text, images and other contents before sharing important documents.
+
+</details>
+
+## Use and support
+
+Free for personal and internal business use under the project licence. Read LICENSE for redistribution and other conditions. Third-party components retain their own licence terms.
+
+If this is the kind of software you want to see grow, you can buy me a coffee. Support is voluntary and never a condition of using the software.
+
+[Buy me a coffee](https://buymeacoffee.com/onaygencturk)
