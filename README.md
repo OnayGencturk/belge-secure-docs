@@ -8,16 +8,24 @@ Create a report, a letter or a reusable document, then prepare the copy you actu
 
 ## Explore the workspace
 
-![Belge Secure Docs, light interface](docs/images/docs-windows.jpg)
+Keep the ribbon and named navigation visible while preparing the document, collapse the sidebar to an icon rail, or switch to full view for more writing space.
 
-A project brief open for editing, alongside the other applications in one tabbed workspace.
+![Belge Secure Docs, expanded workspace](docs/images/workspace-docs-expanded-light.jpg)
+
+| Compact panels | Full-screen workspace |
+| --- | --- |
+| [![Belge Secure Docs: compact panels, light theme](docs/images/workspace-docs-compact-light.jpg)](docs/images/workspace-docs-compact-light.jpg) | [![Belge Secure Docs: full-screen workspace, light theme](docs/images/workspace-docs-fullscreen-light.jpg)](docs/images/workspace-docs-fullscreen-light.jpg) |
 
 <details>
-<summary>Docs: dark interface</summary>
+<summary>See these views in the dark appearance</summary>
 
-![Belge Secure Docs, dark interface](docs/images/docs-windows-dark.jpg)
+| Expanded workspace | Compact panels | Full-screen workspace |
+| --- | --- | --- |
+| [![Belge Secure Docs: expanded workspace, dark theme](docs/images/workspace-docs-expanded-dark.jpg)](docs/images/workspace-docs-expanded-dark.jpg) | [![Belge Secure Docs: compact panels, dark theme](docs/images/workspace-docs-compact-dark.jpg)](docs/images/workspace-docs-compact-dark.jpg) | [![Belge Secure Docs: full-screen workspace, dark theme](docs/images/workspace-docs-fullscreen-dark.jpg)](docs/images/workspace-docs-fullscreen-dark.jpg) |
 
 </details>
+
+[Compare all working views](docs/WORKSPACE-VIEWS.md) · [Explore the Office family](https://github.com/OnayGencturk/belge-secure-office)
 
 ## Bring structure to the work you keep reusing.
 
