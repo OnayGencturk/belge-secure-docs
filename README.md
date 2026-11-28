@@ -61,6 +61,14 @@ Return to the Docs tab when the text needs another pass. A second view of the sa
 
 Choose Docs when writing, reviewing personal information and preparing a protected handoff belong to the same job. The work is local, the shared-copy choices are explicit, and the surrounding Office tools stay close.
 
+## Write locally or bring a Library document into the same editor.
+
+Start a blank document directly or choose a language-specific template with a preview. Find document text from the Home strip, work with formatted or plain-text clipboard choices, and keep proofing close to the draft. Bundled local spelling and grammar support includes Turkish, French, German and Dutch; review suggestions before applying them. Read-aloud uses a suitable installed Windows voice.
+
+Choose Personal local, Business local or Work in Library from the existing working-method control. Open an authorised Library document in Docs and save it back through the same editor. Supported background saving lets you continue writing; the save-status area shows what has been confirmed.
+
+[Working methods and Library](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/LIBRARY.md) · [Settings and appearance](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SETTINGS.md).
+
 ## Part of the Belge Secure family
 
 Use Belge Secure Docs on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). The five document editors can work as tabs in one Office window.
@@ -85,6 +93,8 @@ Availability depends on installed dictionaries, grammar support and suitable Win
 Inspection covers the supported categories; it is not a guarantee that every sensitive detail is found. Review text, images and other contents before sharing important documents.
 
 </details>
+
+[Working methods and settings](docs/WORKING-METHODS.md)
 
 ## Use and support
 
