@@ -55,6 +55,12 @@ For teams, Business can require an approved starting template, save destination 
 
 ![Belge Secure promotional diagram or header](docs/images/privacy-en.png)
 
+## Protect the working file and check the copy you share
+
+Use password-protected Word output for compatible readers or save a separate Bsecure copy for the Belge Secure workflow. Enable encrypted work to protect supported saves and autosaves. Use the privacy review to inspect comments, tracked changes, hidden text and document information. Supported output options can remove reviewer details and review timestamps. Inspect the resulting copy before sending it and follow your organisation’s Business destination and output rules.
+
+[How protection works across the Belge Secure family](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SECURITY-AND-PRIVACY.md).
+
 ## Continue the job in another tab.
 
 Export your document to PDF and continue in the PDF tab for final page work, compatible certificate or card signing, an optional signing cover and closing record, or a protected output copy.
