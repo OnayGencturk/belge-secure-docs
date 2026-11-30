@@ -6,6 +6,10 @@ Create a report, a letter or a reusable document, then prepare the copy you actu
 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
+[Open the illustrated step-by-step Docs guide](docs/STEP-BY-STEP.md). Start or open a document, apply heading styles, export a PDF copy and set clipboard defaults.
+
+Available in English, Türkçe, Français, Nederlands (BE) and Deutsch.
+
 ## Explore the workspace
 
 Keep the ribbon and named navigation visible while preparing the document, collapse the sidebar to an icon rail, or switch to full view for more writing space.
